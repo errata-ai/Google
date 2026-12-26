@@ -11,3 +11,5 @@ The following options aren't supported.
 The emulator supports these filters.
 
 Create a new project in the console.
+
+As of this writing, it does not yet work. It might in the future.

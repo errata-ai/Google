@@ -1,0 +1,4 @@
+$ cdf ${ROOTDIR}/fixtures/CodePossessives
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:1:15:Google.CodePossessives:Don't make a code item possessive: '`wordCount`'s'.
+test.md:3:5:Google.CodePossessives:Don't make a code item possessive: '`Foo`’s'.

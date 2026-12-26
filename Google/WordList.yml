@@ -12,18 +12,23 @@ swap:
   Ajax: AJAX
   Android device: Android-powered device
   android: Android
-  API explorer: APIs Explorer
+  API [Ee]xplorer: APIs Explorer
   authN: authentication
   authZ: authorization
   CLI: command-line tool
-  Cloud: Google Cloud Platform|GCP
+  # Not in a product's name: 'Cloud Run', 'Google Cloud'.
+  '(?<!\b[A-Z][\w.]* )Cloud(?! [A-Z])': Google Cloud
   Container Engine: Kubernetes Engine
-  Developers Console: Google API Console|API Console
+  (?:Google )?Developers Console: Google Cloud console
+  '(?:cURL|CURL)': curl
+  '(?:IPSec|IPSEC)': IPsec
   Google account: Google Account
   Google accounts: Google Accounts
-  Googling: search with Google
+  'Googling|googling': searching with Google
+  '(?:G|g)oogled': searched with Google
   HTTPs: HTTPS
   k8s: Kubernetes
-  SHA1: SHA-1|HAS-SHA1
+  '(?<!-)SHA1': SHA-1
+  UNICODE: Unicode
   url: URL
   World Wide Web: web

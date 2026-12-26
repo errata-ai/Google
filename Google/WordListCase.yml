@@ -12,7 +12,7 @@ action:
 swap:
   "(?:API Console|dev|developer) key": API key
   "(?:cell ?phone|smart ?phone)": phone|mobile phone
-  "(?:dev|developer|APIs) console": API console
+  "(?:dev|developer) console": Google Cloud console
   "(?:e-mail|Email|E-mail)": email
   "(?:file ?path|path ?name)": path
   "(?:kill|terminate|abort)": stop|exit|cancel|end
@@ -27,7 +27,8 @@ swap:
   'Google (?:I\-O|IO)': Google I/O
   "tap (?:&|and) hold": touch & hold
   "un(?:check|select)": clear
-  above: preceding
+  # 'or above' after a version is VersionRange.yml.
+  '(?<!\b(?:or|and) )above': preceding
   account name: username
   action bar: app bar
   admin: administrator
@@ -61,9 +62,130 @@ swap:
   sign into: sign in to
   '(?<!single )sign-?on': single sign-on
   static IP address: static external IP address
-  stylesheet: style sheet
   synch: sync
   tablename: table name
-  tablet: device
   'touch(?! ?(?:&|and) hold)': tap
   vs\.: versus
+  # One word, two words, or a hyphen.
+  auto-healing: autohealing
+  auto-scaling: autoscaling
+  auto-scaler: autoscaler
+  auto-tagging: autotagging
+  'auto[- ]populate': autopopulate
+  'back[- ]end': backend
+  'back[- ]ends': backends
+  code base: codebase
+  code bases: codebases
+  'code[- ]lab': codelab
+  'code[- ]labs': codelabs
+  co-locate: colocate
+  co-located: colocated
+  data cleansing: data cleaning
+  datacenter: data center
+  datacenters: data centers
+  # Not 'DataSource', 'DataType', or 'FileSystem', which are names in code.
+  '(?-i:[Dd]atasource)': data source
+  '(?-i:[Dd]atasources)': data sources
+  '(?-i:[Dd]atatype)': data type
+  '(?-i:[Dd]atatypes)': data types
+  deep-linking: deep linking
+  '(?:docset|doc set)': documentation set
+  '(?:docsets|doc sets)': documentation sets
+  e-commerce: ecommerce
+  end point: endpoint
+  end points: endpoints
+  '(?-i:[Ff]ilesystem)': file system
+  '(?-i:[Ff]ilesystems)': file systems
+  'front[- ]end': frontend
+  'front[- ]ends': frontends
+  hard-code: hardcode
+  hard-coded: hardcoded
+  hard-coding: hardcoding
+  'health[- ]care': healthcare
+  host name: hostname
+  host names: hostnames
+  in-line: inline
+  inter-cluster: intercluster
+  'key(?:/| )value pair': key-value pair
+  'key(?:/| )value pairs': key-value pairs
+  'life[- ]cycle': lifecycle
+  'life[- ]cycles': lifecycles
+  'live[- ]stream': livestream
+  'live[- ]streams': livestreams
+  long running operation: long-running operation
+  long running operations: long-running operations
+  micro-service: microservice
+  micro-services: microservices
+  name space: namespace
+  name spaces: namespaces
+  nameserver: name server
+  nameservers: name servers
+  '(?:on[- ]premise|on[- ]prem)': on-premises
+  pre-built: prebuilt
+  pre-emptible: preemptible
+  pre-recorded: prerecorded
+  pre-submit: presubmit
+  preexisting: pre-existing
+  preshared: pre-shared
+  run book: runbook
+  run books: runbooks
+  '(?:screen[- ]shot|screensnap)': screenshot
+  '(?:screen[- ]shots|screensnaps)': screenshots
+  '(?:sub[- ]zone)': subzone
+  '(?:sub[- ]zones)': subzones
+  sub-tree: subtree
+  sub-trees: subtrees
+  subcommand: sub-command
+  subcommands: sub-commands
+  'time[- ]frame': timeframe
+  'time[- ]frames': timeframes
+  'time[- ]stamp': timestamp
+  'time[- ]stamps': timestamps
+  time-to-live: time to live
+  'tool[- ]kit': toolkit
+  'tool[- ]kits': toolkits
+  'touch[- ]screen': touchscreen
+  'touch[- ]screens': touchscreens
+  transcompile: transpile
+  'unix like|unixlike': Unix-like
+  userbase: user base
+  walk-through: walkthrough
+  walk-throughs: walkthroughs
+  webserver: web server
+  webservers: web servers
+  white paper: whitepaper
+  white papers: whitepapers
+  'white[- ]space': whitespace
+  'wild[- ]card': wildcard
+  'wild[- ]cards': wildcards
+  # One term for another.
+  allow you to: let you
+  allows you to: lets you
+  appendices: appendixes
+  billing charges: billed charges
+  click and drag: drag
+  comprise: consist of
+  comprises: consists of
+  'disclosure (?:triangle|widget)': expander arrow
+  dummy variable: placeholder
+  dummy variables: placeholders
+  'for instance(?=,)': for example
+  'hover over': hold the pointer over
+  learnings: knowledge
+  log in to: sign in to
+  log out of: sign out of
+  postmortem: retrospective
+  postmortems: retrospectives
+  repo: repository
+  repos: repositories
+  signin: sign-in
+  signout: sign-out
+  tarball: tar file
+  tarballs: tar files
+  '(?:unarchive|uncompress|untar|unzip)': extract
+  '(?:unarchives|uncompresses|untars|unzips)': extracts
+  utilize: use
+  utilizes: uses
+  utilizing: using
+  webmaster: website owner
+  webmasters: website owners

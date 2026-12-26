@@ -5,3 +5,9 @@ test.md:5:12:Google.Jargon:Avoid the jargon 'break-glass'.
 test.md:7:8:Google.Jargon:Avoid the jargon 'swim lane'.
 test.md:9:5:Google.Jargon:Avoid the jargon 'camelCase'.
 test.md:9:22:Google.Jargon:Avoid the jargon 'swimlane'.
+test.md:13:1:Google.Jargon:Avoid the jargon 'Spin up'.
+test.md:13:11:Google.Jargon:Avoid the jargon 'war room'.
+test.md:13:33:Google.Jargon:Avoid the jargon 'blast radius'.
+test.md:15:1:Google.Jargon:Avoid the jargon 'Lift and shift'.
+test.md:15:25:Google.Jargon:Avoid the jargon 'slice and dice'.
+test.md:15:54:Google.Jargon:Avoid the jargon 'single pane of glass'.

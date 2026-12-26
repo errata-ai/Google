@@ -1,0 +1,6 @@
+$ cdf ${ROOTDIR}/fixtures/Procedures
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:1:1:Google.ProcedureIntro:Introduce a procedure with a complete sentence, such as '..., follow these steps:'.
+test.md:4:4:Google.OptionalSteps:Start an optional step with 'Optional:', not '(Optional)'.
+test.md:8:3:Google.OptionalSteps:Start an optional step with 'Optional:', not '(optional):'.
+test.md:18:1:Google.ProcedureIntro:Introduce a procedure with a complete sentence, such as '..., follow these steps:'.

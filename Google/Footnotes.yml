@@ -1,0 +1,8 @@
+extends: existence
+message: "Avoid footnotes. Put the note in the text, or link to it."
+link: https://developers.google.com/style/footnotes
+level: suggestion
+nonword: true
+scope: raw
+tokens:
+  - '(?m)^\[\^[^\]\s]+\]:'

@@ -1,0 +1,8 @@
+extends: existence
+message: "Introduce a procedure with a complete sentence, such as '..., follow these steps:'."
+link: https://developers.google.com/style/procedures
+level: suggestion
+nonword: true
+scope: paragraph
+tokens:
+  - '\ATo [a-z](?![^:]*\b(?:following|steps)\b)[^.,:;?!]*:\s*\z'

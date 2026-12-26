@@ -1,0 +1,14 @@
+extends: existence
+message: "Remove '%s': what's true for you might not be for the reader."
+link: https://developers.google.com/style/tone
+level: suggestion
+ignorecase: true
+# 'simple', 'easy', and 'quick' are left to the writer: they also name things,
+# as in 'simple object' and 'quick start'.
+tokens:
+  - carefully
+  - easily
+  - 'just(?! (?:as|before|after|like|in time)\b)'
+  - properly
+  - quickly
+  - simply

@@ -5,5 +5,5 @@ nonword: true
 level: suggestion
 scope: raw
 tokens:
-  - '\b(?:[Cc]lick|[Tt]ap|[Pp]ress|[Ss]elect) the (?:\*\*[^*\n]+\*\*|"[^"\n]+") button'
+  - '\b(?:[Cc]lick|[Tt]ap|[Pp]ress|[Ss]elect) the (?:\*\*[^*\n]+\*\*|"[^"\n]+") button\b'
   - '\*\*[^*\n]+?\s?(?:\.\.\.|…)\*\*'

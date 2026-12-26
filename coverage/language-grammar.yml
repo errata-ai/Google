@@ -20,7 +20,7 @@ contractions: true
 # OptionalPlurals.yml
 pluralization: true
 
-possessives: false
+possessives: true #CodePossessives.yml
 
 prepositions: false
 

@@ -13,3 +13,5 @@ To save the settings, click **Save**.
 Turn on the setting in the Navigation panel. The toggle is on.
 
 Use the toggle switch, and click **OK**.
+
+In the pop-up, open the drop-down list, or the kebab menu in the left nav.

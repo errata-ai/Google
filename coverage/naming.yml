@@ -1,6 +1,6 @@
 # Names and naming — https://developers.google.com/style/
 
-examples: false
+examples: true #ExampleDomains.yml
 
 # FileTypes.yml
 filenames: true

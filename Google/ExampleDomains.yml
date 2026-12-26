@@ -1,0 +1,13 @@
+extends: existence
+message: "Use a reserved domain, such as example.com, instead of '%s'."
+link: https://developers.google.com/style/examples
+level: suggestion
+ignorecase: true
+nonword: true
+# Raw, because most sample domains are in code. Each could be registered, and
+# most are.
+scope: raw
+tokens:
+  - '(?<![\w-])(?:your|my)-?(?:app|blog|company|domain|org|server|shop|site|store|website)\.(?:com|io|net|org)\b(?!-)'
+  - '(?<![\w.-])(?:abc|acme|bar|company|domain|foo|foobar|test|xyz)\.(?:com|net|org)\b(?!-)'
+  - '(?<=@)(?:abc|acme|bar|company|domain|foo|foobar|test|xyz)\.(?:com|net|org)\b(?!-)'

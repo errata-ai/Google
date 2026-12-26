@@ -1,0 +1,25 @@
+extends: existence
+message: "Avoid '%s'. The word list has alternatives."
+link: https://developers.google.com/style/word-list
+level: suggestion
+ignorecase: true
+# Words the list asks to avoid where the replacement depends on the sentence.
+tokens:
+  - '(?:[a-z]+-)?agnostic'
+  - and so (?:on|forth)
+  - anti-patterns?
+  - best[- ]effort
+  - 'copy and paste'
+  - 'desired?'
+  - gurus?
+  - 'house[- ]?keeping'
+  - jank(?:y)?
+  - ninjas?
+  - performant
+  - please
+  - 're?triable'
+  - 'sherpas?'
+  - 'triable'
+  - via
+  - vice versa
+  - 'wish(?:es|ed)?'

@@ -1,0 +1,15 @@
+$ cdf ${ROOTDIR}/fixtures/WordChoice
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:1:1:Google.WordChoice:Avoid 'Please'. The word list has alternatives.
+test.md:1:16:Google.WordChoice:Avoid 'via'. The word list has alternatives.
+test.md:3:9:Google.WordChoice:Avoid 'desired'. The word list has alternatives.
+test.md:3:23:Google.WordChoice:Avoid 'and so on'. The word list has alternatives.
+test.md:5:3:Google.WordChoice:Avoid 'platform-agnostic'. The word list has alternatives.
+test.md:5:22:Google.WordChoice:Avoid 'performant'. The word list has alternatives.
+test.md:7:8:Google.WordChoice:Avoid 'wish'. The word list has alternatives.
+test.md:7:36:Google.WordChoice:Avoid 'vice versa'. The word list has alternatives.
+test.md:9:9:Google.Subjective:Remove 'simply': what's true for you might not be for the reader.
+test.md:9:31:Google.Subjective:Remove 'just': what's true for you might not be for the reader.
+test.md:11:1:Google.Subjective:Remove 'Easily': what's true for you might not be for the reader.
+test.md:11:23:Google.Subjective:Remove 'quickly': what's true for you might not be for the reader.
+test.md:11:35:Google.Subjective:Remove 'carefully': what's true for you might not be for the reader.

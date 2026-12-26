@@ -26,4 +26,4 @@ other-sources: false
 # Timeless.yml
 timeless-documentation: true
 
-tone: false
+tone: true #Subjective.yml

@@ -7,7 +7,25 @@ ignorecase: true
 # terms, but those have ordinary technical meanings and accounted for every hit
 # on a 950-file corpus, so only the unambiguous figurative terms are listed.
 tokens:
+  - blast radius
   - break-glass
+  - 'brown[- ]bag'
+  - build (?:cop|sheriff)s?
   - camel ?case
+  - '(?:kebab|kabob)[- ]case'
+  - lift[- ]and[- ]shift
+  - mom test
+  - monkey test(?:s|ing)?
+  - NoOps
   - out-of-the-box
+  - pets (?:versus|vs\.?|v\.) cattle
+  - shift(?:s|ed|ing)? left
+  - single pane of glass
+  - slic(?:e|ing) and dic(?:e|ing)
+  - 'sp(?:in|ins|inning|un) up'
   - swim ?lane
+  - tribal (?:knowledge|wisdom)
+  - voil[aà]
+  - voodoo
+  - 'war[- ]?room'
+  - 'white[- ]?glove'

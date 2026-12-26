@@ -1,0 +1,13 @@
+extends: existence
+message: "Start an optional step with 'Optional:', not '%s'."
+link: https://developers.google.com/style/procedures#optional-steps
+level: suggestion
+ignorecase: true
+nonword: true
+scope: list
+action:
+  name: replace
+  params:
+    - 'Optional:'
+tokens:
+  - '\A\s*\(optional\)[:.]?'

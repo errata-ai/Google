@@ -9,3 +9,7 @@ test.md:7:1:Google.UILabels:Refer to the UI element by its label alone in 'Click
 test.md:7:29:Google.UILabels:Refer to the UI element by its label alone in 'click the "Cancel" button'.
 test.md:9:7:Google.UILabels:Refer to the UI element by its label alone in '**Browse...**'.
 test.md:13:28:Google.UIElements:Don't use 'Navigation panel' to describe a UI element.
+test.md:17:8:Google.UIElements:Don't use 'pop-up' to describe a UI element.
+test.md:17:25:Google.UIElements:Don't use 'drop-down' to describe a UI element.
+test.md:17:48:Google.UIElements:Don't use 'kebab menu' to describe a UI element.
+test.md:17:66:Google.UIElements:Don't use 'left nav' to describe a UI element.

@@ -1,0 +1,9 @@
+extends: existence
+message: "Don't make a code item possessive: '%s'."
+link: https://developers.google.com/style/possessives
+level: suggestion
+nonword: true
+# Raw, because the text of a code span is masked everywhere else.
+scope: raw
+tokens:
+  - '(?<!`)`[^`\n]+`[''’]s\b'

@@ -1,0 +1,49 @@
+extends: substitution
+message: "Consider using '%s' instead of '%s'."
+link: https://developers.google.com/style/inclusive-documentation
+level: warning
+ignorecase: true
+capitalize: true
+action:
+  name: replace
+# Terms the word list replaces; gendered job titles are in GenderBias.yml.
+swap:
+  'black[- ]?hat': unethical
+  'black[- ]?list': denylist|blocklist
+  'black[- ]?lists': denylists|blocklists
+  'black[- ]?listed': on the denylist|blocked
+  'black[- ]?listing': adding to the denylist|blocking
+  'gr[ae]y[- ]?list': provisional denylist
+  'white[- ]?hat': ethical
+  'white[- ]?list': allowlist
+  'white[- ]?lists': allowlists
+  'white[- ]?listed': on the allowlist|allowed
+  'white[- ]?listing': adding to the allowlist|allowing
+  'blind to': unaware of
+  crazy: unexpected|complicated
+  cripple: slow down|impair
+  cripples: slows down|impairs
+  crippled: slowed down|impaired
+  crippling: slowing down|impairing
+  dumb down: simplify
+  'female (?:adapter|connector)': socket
+  'male (?:adapter|connector)': plug
+  final solution: solution
+  first-class citizen: core feature
+  first-class citizens: core features
+  ghetto: clumsy|inelegant
+  'grandfathered(?: in)?': legacy|exempt
+  '(?:grand[- ]?father) clause': exemption
+  '(?:hey |you )?guys': everyone|folks
+  insane: unexpected|complicated
+  lame: inadequate
+  'man[- ]?hours?': person hours
+  man-in-the-middle: person-in-the-middle|on-path
+  manned: staffed|crewed
+  'master(?: ?/ ?|[- ])slave': primary/replica|controller/worker
+  preferred pronouns: pronouns
+  'sanity[- ]check': quick check|confidence check
+  'sanity[- ]checks': quick checks|confidence checks
+  sexy: powerful|elegant
+  slave: replica|worker
+  slaves: replicas|workers

@@ -8,7 +8,7 @@ format-examples: false
 # AltText.yml, AltTextLength.yml
 images: true
 
-footnotes: false
+footnotes: true #Footnotes.yml
 
 headings: false
 
@@ -29,7 +29,7 @@ paragraph-structure: false
 # PhoneNumbers.yml
 phone-numbers: true
 
-procedures: false
+procedures: true #OptionalSteps.yml
 
 # TableHeadings.yml, TableHeadingPunctuation.yml
 tables: true

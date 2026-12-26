@@ -1,0 +1,4 @@
+$ cdf ${ROOTDIR}/fixtures/Footnotes
+$ vale --output=line --sort --normalize --relative --no-global --no-exit .
+test.md:3:1:Google.Footnotes:Avoid footnotes. Put the note in the text, or link to it.
+test.md:4:1:Google.Footnotes:Avoid footnotes. Put the note in the text, or link to it.

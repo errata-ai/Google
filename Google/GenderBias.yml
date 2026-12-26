@@ -1,7 +1,6 @@
 extends: substitution
 message: "Consider using '%s' instead of '%s'."
 ignorecase: true
-capitalize: true
 link: "https://developers.google.com/style/inclusive-documentation"
 level: error
 action:
@@ -16,8 +15,9 @@ swap:
   authoress: author
   camera(?:man|woman): camera operator
   camera(?:men|women): camera operators
-  door(?:man|woman): concierge
-  door(?:men|women): concierges
+  # "doorman" is a warning, in Inclusive.yml.
+  doorwoman: concierge
+  doorwomen: concierges
   draft(?:man|woman): drafter
   draft(?:men|women): drafters
   fire(?:man|woman): firefighter

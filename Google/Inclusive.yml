@@ -3,7 +3,6 @@ message: "Consider using '%s' instead of '%s'."
 link: https://developers.google.com/style/inclusive-documentation
 level: warning
 ignorecase: true
-capitalize: true
 action:
   name: replace
 # Terms the word list replaces; gendered job titles are in GenderBias.yml.
@@ -25,6 +24,8 @@ swap:
   cripples: slows down|impairs
   crippled: slowed down|impaired
   crippling: slowing down|impairing
+  doorman: concierge
+  doormen: concierges
   dumb down: simplify
   'female (?:adapter|connector)': socket
   'male (?:adapter|connector)': plug

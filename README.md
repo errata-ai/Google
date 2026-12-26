@@ -18,7 +18,36 @@ Packages = Google
 BasedOnStyles = Vale, Google
 ```
 
-See [Packages](https://vale.sh/docs/keys/packages) for more information.
+See [Packages](https://docs.vale.sh/keys/packages) for more information.
+
+## Customizing
+
+Browse every rule in the [style explorer](https://vale.sh/explorer/google). To fit the style to your project:
+
+- **Switch a rule off, or change its level**, in [your `.vale.ini`](https://docs.vale.sh/topics/styles#switching-rules-on):
+
+  ```ini
+  [*.md]
+  BasedOnStyles = Vale, Google
+
+  Google.Passive = NO
+  Google.Headings = suggestion
+  ```
+
+- **Accept your own names and terms** with a [vocabulary](https://docs.vale.sh/keys/vocabularies). Every rule treats its entries as exceptions.
+
+- **Change what a rule matches** by [extending it](https://docs.vale.sh/topics/styles#extending-another-rule) in a style of your own, then switching the original off. This needs Vale 3.20.0 or later:
+
+  ```yaml
+  # styles/House/Terms.yml
+  extends: Google.WordListCase
+  swap-:
+    - admin
+  ```
+
+- **Decide when to take an update** by [pinning a release](https://docs.vale.sh/guides/stable-builds#pin-your-packages). A new release can add warnings and suggestions.
+
+For general-purpose rules to build a style from, see [Std](https://vale.sh/explorer/std).
 
 ## Repository Structure
 

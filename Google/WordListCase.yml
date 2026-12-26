@@ -6,7 +6,6 @@ level: warning
 # ('Touch the screen', not only 'touch the screen'). Entries that must stay
 # case-sensitive are in WordList.yml.
 ignorecase: true
-capitalize: true
 action:
   name: replace
 swap:

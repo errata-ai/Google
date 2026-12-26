@@ -6,7 +6,8 @@ level: error
 action:
   name: edit
   params:
-    - trim_right
-    - "!"
+    - regex
+    - '!$'
+    - '.'
 tokens:
-  - '\w+!(?:\s|$)'
+  - '\w+!(?=\s|$)'

@@ -3,8 +3,10 @@ message: "Use '%s' instead of '%s'."
 link: 'https://developers.google.com/style/contractions'
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
+# 'Here it is.' has no contraction: the phrase can't end its clause.
 swap:
   are not: aren't
   cannot: can't
@@ -14,17 +16,17 @@ swap:
   does not: doesn't
   has not: hasn't
   have not: haven't
-  how is: how's
+  'how is(?![.,;:!?)]|\s*\z)': how's
   is not: isn't
-  it is: it's
+  'it is(?![.,;:!?)]|\s*\z)': it's
   should not: shouldn't
-  that is: that's
-  they are: they're
+  'that is(?![.,;:!?)]|\s*\z)': that's
+  'they are(?![.,;:!?)]|\s*\z)': they're
   was not: wasn't
-  we are: we're
-  we have: we've
+  'we are(?![.,;:!?)]|\s*\z)': we're
+  'we have(?![.,;:!?)]|\s*\z)': we've
   were not: weren't
-  what is: what's
-  when is: when's
-  where is: where's
+  'what is(?![.,;:!?)]|\s*\z)': what's
+  'when is(?![.,;:!?)]|\s*\z)': when's
+  'where is(?![.,;:!?)]|\s*\z)': where's
   will not: won't

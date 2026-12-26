@@ -6,7 +6,8 @@ nonword: true
 action:
   name: edit
   params:
-    - trim_right
-    - "(s)"
+    - regex
+    - '\(s\)$'
+    - ''
 tokens:
   - '\b\w+\(s\)'

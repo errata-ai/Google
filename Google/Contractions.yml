@@ -3,6 +3,7 @@ message: "Use '%s' instead of '%s'."
 link: 'https://developers.google.com/style/contractions'
 level: suggestion
 ignorecase: true
+capitalize: true
 action:
   name: replace
 # 'Here it is.' has no contraction: the phrase can't end its clause.

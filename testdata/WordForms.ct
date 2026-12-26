@@ -1,9 +1,9 @@
 $ cdf ${ROOTDIR}/fixtures/WordForms
 $ vale --output=line --sort --normalize --relative --no-global --no-exit .
-test.md:1:1:Google.WordListCase:Use 'backend' instead of 'Back-end'.
+test.md:1:1:Google.WordListCase:Use 'Backend' instead of 'Back-end'.
 test.md:1:32:Google.WordListCase:Use 'file system' instead of 'filesystem'.
 test.md:3:3:Google.WordListCase:Use 'frontend' instead of 'front end'.
-test.md:5:1:Google.WordListCase:Use 'hardcoded' instead of 'Hard-coded'.
+test.md:5:1:Google.WordListCase:Use 'Hardcoded' instead of 'Hard-coded'.
 test.md:5:12:Google.WordListCase:Use 'hostnames' instead of 'host names'.
 test.md:5:24:Google.WordListCase:Use 'ecommerce' instead of 'e-commerce'.
 test.md:5:40:Google.WordListCase:Use 'healthcare' instead of 'health care'.
@@ -16,14 +16,14 @@ test.md:9:19:Google.WordListCase:Use 'web server' instead of 'webserver'.
 test.md:9:38:Google.WordListCase:Use 'data center' instead of 'datacenter'.
 test.md:11:5:Google.WordListCase:Use 'key-value pairs' instead of 'key/value pairs'.
 test.md:11:28:Google.WordListCase:Use 'data type' instead of 'datatype'.
-test.md:13:1:Google.WordListCase:Use 'extract' instead of 'Untar'.
+test.md:13:1:Google.WordListCase:Use 'Extract' instead of 'Untar'.
 test.md:13:11:Google.WordListCase:Use 'tar file' instead of 'tarball'.
 test.md:13:28:Google.WordListCase:Use 'repository' instead of 'repo'.
-test.md:15:1:Google.WordListCase:Use 'for example' instead of 'For instance'.
+test.md:15:1:Google.WordListCase:Use 'For example' instead of 'For instance'.
 test.md:15:15:Google.WordListCase:Use 'hold the pointer over' instead of 'hover over'.
 test.md:15:33:Google.WordListCase:Use 'lets you' instead of 'allows you to'.
 test.md:15:47:Google.WordListCase:Use 'sign in to' instead of 'log in to'.
-test.md:17:1:Google.WordListCase:Use 'use' instead of 'Utilize'.
+test.md:17:1:Google.WordListCase:Use 'Use' instead of 'Utilize'.
 test.md:17:13:Google.WordListCase:Use 'on-premises' instead of 'on-prem'.
 test.md:17:21:Google.WordListCase:Use 'sub-command' instead of 'subcommand'.
 test.md:19:11:Google.WordList:Use 'Google Cloud' instead of 'Cloud'.

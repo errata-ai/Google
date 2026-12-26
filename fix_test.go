@@ -25,6 +25,7 @@ func TestFixes(t *testing.T) {
 		{"Exclamation", "That works!", "That works."},
 		{"Contractions", "I hear it is fine.", "I hear it's fine."},
 		{"GenderBias", "Two firemen met.", "Two firefighters met."},
+		{"GenderBias", "Firemen met.", "Firefighters met."},
 		{"Inclusive", "Ask the doorman.", "Ask the concierge."},
 		{"OptionalPlurals", "Name the class(s) here.", "Name the class here."},
 		{"OptionalPlurals", "Stop the process(s) now.", "Stop the process now."},

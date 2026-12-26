@@ -1,6 +1,6 @@
 {
-  "feed": "https://github.com/errata-ai/Google/releases.atom",
-  "vale_version": ">=1.0.0",
+  "feed": "https://github.com/vale-cli/Google/releases.atom",
+  "vale_version": ">=3.4.1",
   "license_files": [
     "LICENSE"
   ]
